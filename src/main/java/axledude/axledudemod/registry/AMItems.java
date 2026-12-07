@@ -15,7 +15,7 @@ public class AMItems {
 
     public static final DeferredItem<Item> EXAMPLE_ITEM = ITEMS.registerSimpleItem("example_item", new Item.Properties().food(new FoodProperties.Builder().alwaysEdible().nutrition(1).saturationModifier(2f).build()));
 
-    public static final DeferredItem<SpawnEggItem> EXAMPLE_SPAWN_EGG = ITEMS.registerSimpleItem("example_spawn_egg", () -> new SpawnEggItem(AMEntityTypes.EXAMPLE_ENTITY.get(), , , new Item.Properties()));
+    public static final DeferredItem<Item> EXAMPLE_SPAWN_EGG = ITEMS.registerItem("example_spawn_egg", prop -> new SpawnEggItem(AMEntityTypes.EXAMPLE_ENTITY.get(), 0xffffffff, 0xffffffff, new Item.Properties()));
 
     //==================================================================================================================================================================
     //      Block Items:
